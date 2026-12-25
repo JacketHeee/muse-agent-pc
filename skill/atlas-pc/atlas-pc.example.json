@@ -1,0 +1,1 @@
+{"_ghi_chu":"Mẫu cấu hình trống. Bản thật tên là atlas-pc.json, nằm cạnh pc.py, do lệnh pair tự tạo với quyền file hạn chế (0600). File thật chứa token ghép nối: KHÔNG chia sẻ, KHÔNG đưa vào chat/log/kho mã, KHÔNG sao chép sang máy khác. Muốn ngắt kết nối thì bấm Ngắt ghép nối tại máy đích, không chỉ xóa file này.","host":"","machine_name":"","port":8765,"token":""}
